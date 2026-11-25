@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "requirements": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "mainhand": {
+                "predicates": {
+                  "minecraft:custom_data": {
+                    "ncrs": {
+                      "lucky_dip": {}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "ncrs": {
+                "lucky_dip": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ncrs:items/lucky_dip/roll/init"
+  }
+}

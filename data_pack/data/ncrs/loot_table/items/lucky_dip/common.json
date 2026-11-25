@@ -1,0 +1,44 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:recovery_compass",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "ncrs:lucky_dip/common",
+                "minecraft:custom_name": {
+                  "translate": "item.ncrs.lucky_dip.common",
+                  "fallback": "Cosmetic Lucky Dip (Common)",
+                  "italic": false
+                },
+                "minecraft:custom_data": {
+                  "ncrs": {
+                    "id": "ncrs:common_lucky_dip",
+                    "lucky_dip": {
+                      "pool": "ncrs:items/lucky_dip/pools/common"
+                    }
+                  }
+                },
+                "minecraft:consumable": {
+                  "animation": "none",
+                  "consume_seconds": 3.4e+38,
+                  "has_consume_particles": false
+                },
+                "minecraft:use_effects": {
+                  "can_sprint": true,
+                  "speed_multiplier": 1,
+                  "interact_vibrations": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

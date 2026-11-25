@@ -1,0 +1,1 @@
+$data modify storage ncrs:items/lucky_dip/roll data.roll.cosmetic set from storage ncrs:api/lucky_dip pool[$(index)]
