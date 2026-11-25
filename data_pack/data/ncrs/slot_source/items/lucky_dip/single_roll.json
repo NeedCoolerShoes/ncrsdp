@@ -1,5 +1,0 @@
-{
-  "type": "minecraft:limit_slots",
-  "slot_source": "ncrs:items/lucky_dip/roll",
-  "limit": 1
-}

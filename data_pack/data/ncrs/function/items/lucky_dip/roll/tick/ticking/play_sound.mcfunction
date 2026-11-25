@@ -1,0 +1,1 @@
+playsound ncrs:item.lucky_dip.roll player @s ~ ~ ~ 0.1 1.5

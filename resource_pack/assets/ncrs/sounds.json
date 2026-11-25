@@ -1,0 +1,18 @@
+{
+  "item.lucky_dip.roll": {
+    "subtitle": "item.ncrs.lucky_dip.sound.rolling",
+    "sounds": [
+      {
+        "name": "ncrs:items/lucky_dip/roll"
+      }
+    ]
+  },
+  "item.lucky_dip.complete": {
+    "subtitle": "item.ncrs.lucky_dip.sound.complete",
+    "sounds": [
+      {
+        "name": "ncrs:items/lucky_dip/complete"
+      }
+    ]
+  }
+}

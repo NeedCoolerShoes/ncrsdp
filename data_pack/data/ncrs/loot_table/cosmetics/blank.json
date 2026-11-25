@@ -1,0 +1,44 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:recovery_compass",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "ncrs:blank",
+                "minecraft:custom_data": {
+                  "ncrs": {
+                    "cosmetic": {}
+                  }
+                },
+                "minecraft:item_name": {
+                  "text": "",
+                  "color": "#ffff55"
+                },
+                "minecraft:custom_model_data": {
+                  "strings": [
+                    "ncrs:api/cosmetic"
+                  ]
+                },
+                "minecraft:tooltip_style": "ncrs:cosmetics/common",
+                "minecraft:lore": [
+                  {
+                    "translate": "item.ncrs.api.cosmetic.lore.instructions",
+                    "fallback": "Use in a Cosmetics Table to apply this to an item.",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

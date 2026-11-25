@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:sub",
+  "left": {
+    "type": "minecraft:add",
+    "inputs": [
+      {
+        "type": "minecraft:storage",
+        "storage": "ncrs:items/lucky_dip/roll",
+        "path": "data.roll.started_at"
+      },
+      "ncrs:items/lucky_dip/roll/duration"
+    ]
+  },
+  "right": {
+    "type": "minecraft:score",
+    "target": {
+      "type": "minecraft:fixed",
+      "name": "$world_time"
+    },
+    "score": "ncrs.global"
+  }
+}

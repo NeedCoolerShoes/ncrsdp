@@ -1,0 +1,1 @@
+data modify storage ncrs:utils/registries rarities set value [{id: "common", color: 16777045, hex: "#ffff55"},{id: "rare", color: 5636095, hex: "#55ffff"},{id: "epic", color: 65306, hex: "#00ff1a"},{id: "mythic", color: 16733695, hex: "#ff55ff"}]

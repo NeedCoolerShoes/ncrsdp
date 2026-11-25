@@ -1,0 +1,1 @@
+playsound ncrs:item.lucky_dip.complete player @s ~ ~ ~

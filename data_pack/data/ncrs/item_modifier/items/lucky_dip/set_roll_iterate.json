@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:set_custom_data",
+  "tag": {
+    "ncrs": {
+      "lucky_dip": {
+        "roll": {
+          "iterate": true
+        }
+      }
+    }
+  }
+}

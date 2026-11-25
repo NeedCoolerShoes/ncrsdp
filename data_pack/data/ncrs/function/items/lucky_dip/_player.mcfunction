@@ -1,0 +1,1 @@
+execute if items entity @s ncrs:items/lucky_dip/roll * run function ncrs:items/lucky_dip/roll/tick/init
