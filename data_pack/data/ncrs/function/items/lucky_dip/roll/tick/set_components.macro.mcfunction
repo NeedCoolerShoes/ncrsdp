@@ -1,0 +1,1 @@
+$item modify entity @s ncrs:items/lucky_dip/single_roll_iterate {type:"minecraft:set_components",components:$(components)}

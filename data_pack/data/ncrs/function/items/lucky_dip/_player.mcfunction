@@ -1,1 +1,2 @@
 execute if items entity @s ncrs:items/lucky_dip/roll * run function ncrs:items/lucky_dip/roll/tick/init
+execute if score @s ncrs.items.lucky_dip.cooldown matches 1.. run scoreboard players remove @s ncrs.items.lucky_dip.cooldown 1
