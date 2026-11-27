@@ -1,0 +1,13 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:modifiers/glittering_dust"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:modifiers/blank_id_card"
+    }
+  ]
+}

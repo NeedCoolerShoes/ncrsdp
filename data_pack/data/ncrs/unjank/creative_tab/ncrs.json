@@ -1,0 +1,14 @@
+{
+  "icon": {
+    "id": "minecraft:recovery_compass",
+    "components": {
+      "minecraft:item_model": "ncrs:workbench/cosmetics_bench"
+    }
+  },
+  "title": "NeedCoolerShoes",
+  "items": [
+    "ncrs:workbench",
+    "ncrs:modifiers",
+    "ncrs:lucky_dips"
+  ]
+}

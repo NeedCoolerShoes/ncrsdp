@@ -1,0 +1,38 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "ncrs:id_card",
+                "minecraft:custom_data": {
+                  "ncrs": {
+                    "id": "ncrs:blank_id_card"
+                  }
+                },
+                "minecraft:item_name": {
+                  "text": "Blank ID Card",
+                  "italic": false
+                },
+                "minecraft:profile": {
+                  "id": [
+                    -970441964,
+                    902187561,
+                    -1809685721,
+                    638338588
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

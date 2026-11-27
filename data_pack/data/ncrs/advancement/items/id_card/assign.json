@@ -18,6 +18,6 @@
     }
   },
   "rewards": {
-    "function": "ncrs:items/id_card/assign"
+    "function": "ncrs:items/id_card/assign/init"
   }
 }

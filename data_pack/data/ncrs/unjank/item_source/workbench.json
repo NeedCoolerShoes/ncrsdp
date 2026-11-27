@@ -1,0 +1,17 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:workbench/cosmetics_bench"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:workbench/mask_stand"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:workbench/palette"
+    }
+  ]
+}
