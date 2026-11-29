@@ -20,7 +20,8 @@
                   "ncrs": {
                     "id": "ncrs:epic_lucky_dip",
                     "lucky_dip": {
-                      "pool": "ncrs:items/lucky_dip/pools/epic"
+                      "pool": "ncrs:api/lucky_dip/pools/epic",
+                      "base_rarity": "epic"
                     }
                   }
                 },

@@ -15,7 +15,7 @@
             "when": "ncrs:api/cosmetic",
             "model": {
               "type": "minecraft:model",
-              "model": "ncrs:item/api/cosmetic/rare"
+              "model": "ncrs:item/api/cosmetic/common"
             }
           }
         ],

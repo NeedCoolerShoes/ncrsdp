@@ -31,6 +31,7 @@
   "item.ncrs.lucky_dip.rolling": "Rolling Cosmetic...",
   "item.ncrs.lucky_dip.sound.rolling": "Rolling Cosmetic...",
   "item.ncrs.lucky_dip.sound.complete": "Finished Rolling Cosmetic",
+  "item.ncrs.lucky_dip.sound.complete_upgrade": "Finished Rolling Upgraded Cosmetic",
   "item.ncrs.modifier.glint_disabled": "Disabled Enchantment Glint",
   "item.ncrs.modifier.glint_enabled": "Added Enchantment Glint",
   "item.ncrs.modifier.name_color": "Changed Name Color",

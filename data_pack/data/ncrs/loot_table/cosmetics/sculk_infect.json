@@ -1,0 +1,168 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:recovery_compass",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "text": "Sculk Infect",
+                "color": "#ff55ff",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "lore": [
+                [
+                  {
+                    "text": "Designed on ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  {
+                    "text": " NeedCoolerShoes",
+                    "color": "gold",
+                    "italic": false
+                  }
+                ],
+                [
+                  {
+                    "text": "by ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": "@tidelta",
+                    "color": "aqua",
+                    "italic": false
+                  }
+                ],
+                "",
+                {
+                  "text": "https://ncrs.skin/s/47217",
+                  "color": "gray",
+                  "italic": false
+                },
+                "",
+                [
+                  {
+                    "text": "",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  " ",
+                  {
+                    "text": "NeedCoolerShoes",
+                    "font": "ncrs:allure",
+                    "color": "gold"
+                  }
+                ]
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "ncrs:cosmetics/sculk_infect",
+                "minecraft:custom_data": {
+                  "ncrs": {
+                    "id": "ncrs:cosmetics/sculk_infect",
+                    "cosmetic": {
+                      "name": "Sculk Infect",
+                      "supports": [
+                        "chest"
+                      ],
+                      "rarity": "mythic",
+                      "item": {
+                        "name": "Sculk Infect",
+                        "description": [
+                          [
+                            {
+                              "text": "Designed on ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            {
+                              "text": " NeedCoolerShoes",
+                              "color": "gold",
+                              "italic": false
+                            }
+                          ],
+                          [
+                            {
+                              "text": "by ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "text": "@tidelta",
+                              "color": "aqua",
+                              "italic": false
+                            }
+                          ],
+                          "",
+                          {
+                            "text": "https://ncrs.skin/s/47217",
+                            "color": "gray",
+                            "italic": false
+                          },
+                          "",
+                          [
+                            {
+                              "text": "",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            " ",
+                            {
+                              "text": "NeedCoolerShoes",
+                              "font": "ncrs:allure",
+                              "color": "gold"
+                            }
+                          ]
+                        ],
+                        "model": "ncrs:cosmetics/sculk_infect"
+                      },
+                      "model": {
+                        "id": "ncrs:cosmetics/sculk_infect"
+                      },
+                      "equipment": {
+                        "id": "ncrs:cosmetics/sculk_infect"
+                      }
+                    }
+                  }
+                },
+                "minecraft:tooltip_style": "ncrs:cosmetics/mythic"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

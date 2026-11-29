@@ -1,0 +1,2 @@
+$execute store result score #initial_rarity ncrs.items.lucky_dip.roll run data get storage ncrs:utils/registries rarities[{id: "$(initial_rarity)"}].value
+$execute store result score #rolled_rarity ncrs.items.lucky_dip.roll run data get storage ncrs:utils/registries rarities[{id: "$(rolled_rarity)"}].value

@@ -14,5 +14,13 @@
         "name": "ncrs:items/lucky_dip/complete"
       }
     ]
+  },
+  "item.lucky_dip.complete_upgrade": {
+    "subtitle": "item.ncrs.lucky_dip.sound.complete_upgrade",
+    "sounds": [
+      {
+        "name": "ncrs:items/lucky_dip/complete_upgrade"
+      }
+    ]
   }
 }

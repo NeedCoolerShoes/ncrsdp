@@ -1,0 +1,1 @@
+execute if data entity @s Item.components."minecraft:custom_name"{font: "ncrs:workbench/cosmetics_bench"} run function ncrs:workbench/cosmetics_bench/break/drop_item

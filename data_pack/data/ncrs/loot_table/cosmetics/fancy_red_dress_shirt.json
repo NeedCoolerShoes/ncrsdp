@@ -1,0 +1,168 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:recovery_compass",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "text": "Fancy Red Dress Shirt",
+                "color": "#ffff55",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "lore": [
+                [
+                  {
+                    "text": "Designed on ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  {
+                    "text": " NeedCoolerShoes",
+                    "color": "gold",
+                    "italic": false
+                  }
+                ],
+                [
+                  {
+                    "text": "by ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": "@wulfian",
+                    "color": "aqua",
+                    "italic": false
+                  }
+                ],
+                "",
+                {
+                  "text": "https://ncrs.skin/s/29842",
+                  "color": "gray",
+                  "italic": false
+                },
+                "",
+                [
+                  {
+                    "text": "",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  " ",
+                  {
+                    "text": "NeedCoolerShoes",
+                    "font": "ncrs:allure",
+                    "color": "gold"
+                  }
+                ]
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "ncrs:cosmetics/fancy_red_dress_shirt",
+                "minecraft:custom_data": {
+                  "ncrs": {
+                    "id": "ncrs:cosmetics/fancy_red_dress_shirt",
+                    "cosmetic": {
+                      "name": "Fancy Red Dress Shirt",
+                      "supports": [
+                        "chest"
+                      ],
+                      "rarity": "common",
+                      "item": {
+                        "name": "Fancy Red Dress Shirt",
+                        "description": [
+                          [
+                            {
+                              "text": "Designed on ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            {
+                              "text": " NeedCoolerShoes",
+                              "color": "gold",
+                              "italic": false
+                            }
+                          ],
+                          [
+                            {
+                              "text": "by ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "text": "@wulfian",
+                              "color": "aqua",
+                              "italic": false
+                            }
+                          ],
+                          "",
+                          {
+                            "text": "https://ncrs.skin/s/29842",
+                            "color": "gray",
+                            "italic": false
+                          },
+                          "",
+                          [
+                            {
+                              "text": "",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            " ",
+                            {
+                              "text": "NeedCoolerShoes",
+                              "font": "ncrs:allure",
+                              "color": "gold"
+                            }
+                          ]
+                        ],
+                        "model": "ncrs:cosmetics/fancy_red_dress_shirt"
+                      },
+                      "model": {
+                        "id": "ncrs:cosmetics/fancy_red_dress_shirt"
+                      },
+                      "equipment": {
+                        "id": "ncrs:cosmetics/fancy_red_dress_shirt"
+                      }
+                    }
+                  }
+                },
+                "minecraft:tooltip_style": "ncrs:cosmetics/common"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:recovery_compass",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "text": "Rainbow tie up boots",
+                "color": "#ff55ff",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "lore": [
+                [
+                  {
+                    "text": "Restored on ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  {
+                    "text": " NeedCoolerShoes",
+                    "color": "gold",
+                    "italic": false
+                  }
+                ],
+                [
+                  {
+                    "text": "by ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": "@kittykay27",
+                    "color": "aqua",
+                    "italic": false
+                  }
+                ],
+                "",
+                {
+                  "text": "https://ncrs.skin/s/813",
+                  "color": "gray",
+                  "italic": false
+                },
+                "",
+                {
+                  "text": "This item was archived from the old site,",
+                  "color": "gray",
+                  "italic": false
+                },
+                {
+                  "text": "and has been lovingly restored.",
+                  "color": "gray",
+                  "italic": false
+                },
+                "",
+                [
+                  {
+                    "text": "",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  " ",
+                  {
+                    "text": "NeedCoolerShoes",
+                    "font": "ncrs:allure",
+                    "color": "gold"
+                  }
+                ]
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "ncrs:cosmetics/rainbow_tie_up_boots",
+                "minecraft:custom_data": {
+                  "ncrs": {
+                    "id": "ncrs:cosmetics/rainbow_tie_up_boots",
+                    "cosmetic": {
+                      "name": "Rainbow tie up boots",
+                      "supports": [
+                        "feet"
+                      ],
+                      "rarity": "mythic",
+                      "item": {
+                        "name": "Rainbow tie up boots",
+                        "description": [
+                          [
+                            {
+                              "text": "Restored on ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            {
+                              "text": " NeedCoolerShoes",
+                              "color": "gold",
+                              "italic": false
+                            }
+                          ],
+                          [
+                            {
+                              "text": "by ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "text": "@kittykay27",
+                              "color": "aqua",
+                              "italic": false
+                            }
+                          ],
+                          "",
+                          {
+                            "text": "https://ncrs.skin/s/813",
+                            "color": "gray",
+                            "italic": false
+                          },
+                          "",
+                          {
+                            "text": "This item was archived from the old site,",
+                            "color": "gray",
+                            "italic": false
+                          },
+                          {
+                            "text": "and has been lovingly restored.",
+                            "color": "gray",
+                            "italic": false
+                          },
+                          "",
+                          [
+                            {
+                              "text": "",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            " ",
+                            {
+                              "text": "NeedCoolerShoes",
+                              "font": "ncrs:allure",
+                              "color": "gold"
+                            }
+                          ]
+                        ],
+                        "model": "ncrs:cosmetics/rainbow_tie_up_boots"
+                      },
+                      "model": {
+                        "id": "ncrs:cosmetics/rainbow_tie_up_boots"
+                      },
+                      "equipment": {
+                        "id": "ncrs:cosmetics/rainbow_tie_up_boots"
+                      }
+                    }
+                  }
+                },
+                "minecraft:tooltip_style": "ncrs:cosmetics/mythic"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

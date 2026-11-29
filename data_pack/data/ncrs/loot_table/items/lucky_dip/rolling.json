@@ -15,6 +15,9 @@
                   "translate": "item.ncrs.lucky_dip.rolling",
                   "fallback": "Rolling Cosmetic..."
                 },
+                "minecraft:custom_model_data": {
+                  "strings": ["ncrs:api/cosmetic"]
+                },
                 "minecraft:max_stack_size": 1
               }
             },

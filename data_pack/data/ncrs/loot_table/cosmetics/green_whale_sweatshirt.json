@@ -1,0 +1,168 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:recovery_compass",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "text": "Green whale sweatshirt",
+                "color": "#ffff55",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "lore": [
+                [
+                  {
+                    "text": "Designed on ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  {
+                    "text": " NeedCoolerShoes",
+                    "color": "gold",
+                    "italic": false
+                  }
+                ],
+                [
+                  {
+                    "text": "by ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": "@kittykay27",
+                    "color": "aqua",
+                    "italic": false
+                  }
+                ],
+                "",
+                {
+                  "text": "https://ncrs.skin/s/23952",
+                  "color": "gray",
+                  "italic": false
+                },
+                "",
+                [
+                  {
+                    "text": "",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  " ",
+                  {
+                    "text": "NeedCoolerShoes",
+                    "font": "ncrs:allure",
+                    "color": "gold"
+                  }
+                ]
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "ncrs:cosmetics/green_whale_sweatshirt",
+                "minecraft:custom_data": {
+                  "ncrs": {
+                    "id": "ncrs:cosmetics/green_whale_sweatshirt",
+                    "cosmetic": {
+                      "name": "Green whale sweatshirt",
+                      "supports": [
+                        "chest"
+                      ],
+                      "rarity": "common",
+                      "item": {
+                        "name": "Green whale sweatshirt",
+                        "description": [
+                          [
+                            {
+                              "text": "Designed on ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            {
+                              "text": " NeedCoolerShoes",
+                              "color": "gold",
+                              "italic": false
+                            }
+                          ],
+                          [
+                            {
+                              "text": "by ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "text": "@kittykay27",
+                              "color": "aqua",
+                              "italic": false
+                            }
+                          ],
+                          "",
+                          {
+                            "text": "https://ncrs.skin/s/23952",
+                            "color": "gray",
+                            "italic": false
+                          },
+                          "",
+                          [
+                            {
+                              "text": "",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            " ",
+                            {
+                              "text": "NeedCoolerShoes",
+                              "font": "ncrs:allure",
+                              "color": "gold"
+                            }
+                          ]
+                        ],
+                        "model": "ncrs:cosmetics/green_whale_sweatshirt"
+                      },
+                      "model": {
+                        "id": "ncrs:cosmetics/green_whale_sweatshirt"
+                      },
+                      "equipment": {
+                        "id": "ncrs:cosmetics/green_whale_sweatshirt"
+                      }
+                    }
+                  }
+                },
+                "minecraft:tooltip_style": "ncrs:cosmetics/common"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

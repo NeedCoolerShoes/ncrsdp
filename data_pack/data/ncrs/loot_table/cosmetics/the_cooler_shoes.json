@@ -1,0 +1,168 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:recovery_compass",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "text": "The Cooler Shoes ™",
+                "color": "#55ffff",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "lore": [
+                [
+                  {
+                    "text": "Designed on ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  {
+                    "text": " NeedCoolerShoes",
+                    "color": "gold",
+                    "italic": false
+                  }
+                ],
+                [
+                  {
+                    "text": "by ",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": "@pancake",
+                    "color": "aqua",
+                    "italic": false
+                  }
+                ],
+                "",
+                {
+                  "text": "https://ncrs.skin/s/9372",
+                  "color": "gray",
+                  "italic": false
+                },
+                "",
+                [
+                  {
+                    "text": "",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "player": {
+                      "name": "NeedCoolerShoes"
+                    }
+                  },
+                  " ",
+                  {
+                    "text": "NeedCoolerShoes",
+                    "font": "ncrs:allure",
+                    "color": "gold"
+                  }
+                ]
+              ],
+              "mode": "replace_all"
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "ncrs:cosmetics/the_cooler_shoes",
+                "minecraft:custom_data": {
+                  "ncrs": {
+                    "id": "ncrs:cosmetics/the_cooler_shoes",
+                    "cosmetic": {
+                      "name": "The Cooler Shoes ™",
+                      "supports": [
+                        "feet"
+                      ],
+                      "rarity": "rare",
+                      "item": {
+                        "name": "The Cooler Shoes ™",
+                        "description": [
+                          [
+                            {
+                              "text": "Designed on ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            {
+                              "text": " NeedCoolerShoes",
+                              "color": "gold",
+                              "italic": false
+                            }
+                          ],
+                          [
+                            {
+                              "text": "by ",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "text": "@pancake",
+                              "color": "aqua",
+                              "italic": false
+                            }
+                          ],
+                          "",
+                          {
+                            "text": "https://ncrs.skin/s/9372",
+                            "color": "gray",
+                            "italic": false
+                          },
+                          "",
+                          [
+                            {
+                              "text": "",
+                              "color": "white",
+                              "italic": false
+                            },
+                            {
+                              "player": {
+                                "name": "NeedCoolerShoes"
+                              }
+                            },
+                            " ",
+                            {
+                              "text": "NeedCoolerShoes",
+                              "font": "ncrs:allure",
+                              "color": "gold"
+                            }
+                          ]
+                        ],
+                        "model": "ncrs:cosmetics/the_cooler_shoes"
+                      },
+                      "model": {
+                        "id": "ncrs:cosmetics/the_cooler_shoes"
+                      },
+                      "equipment": {
+                        "id": "ncrs:cosmetics/the_cooler_shoes"
+                      }
+                    }
+                  }
+                },
+                "minecraft:tooltip_style": "ncrs:cosmetics/rare"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

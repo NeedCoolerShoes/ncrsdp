@@ -1,1 +1,0 @@
-execute if function ncrs:items/lucky_dip/roll/tick/ticking/should_tick run function ncrs:items/lucky_dip/roll/tick/ticking/play_sound

@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "#ncrs:api/lucky_dip/pools/mythic",
+          "expand": true
+        }
+      ]
+    }
+  ]
+}

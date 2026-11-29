@@ -1,0 +1,32 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": {
+            "pools": [
+              {
+                "rolls": 1,
+                "entries": [
+                  {
+                    "type": "minecraft:loot_table",
+                    "value": "#ncrs:api/lucky_dip/pools/common",
+                    "expand": true
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 80
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "ncrs:api/lucky_dip/pools/rare",
+          "weight": 20
+        }
+      ]
+    }
+  ]
+}
