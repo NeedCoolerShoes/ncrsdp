@@ -63,29 +63,11 @@
                   "text": "and has been lovingly restored.",
                   "color": "gray",
                   "italic": false
-                },
-                "",
-                [
-                  {
-                    "text": "",
-                    "color": "white",
-                    "italic": false
-                  },
-                  {
-                    "player": {
-                      "name": "NeedCoolerShoes"
-                    }
-                  },
-                  " ",
-                  {
-                    "text": "NeedCoolerShoes",
-                    "font": "ncrs:allure",
-                    "color": "gold"
-                  }
-                ]
+                }
               ],
               "mode": "replace_all"
             },
+            "ncrs:api/cosmetic/lore/mythic",
             {
               "type": "minecraft:set_components",
               "components": {
@@ -147,26 +129,7 @@
                             "text": "and has been lovingly restored.",
                             "color": "gray",
                             "italic": false
-                          },
-                          "",
-                          [
-                            {
-                              "text": "",
-                              "color": "white",
-                              "italic": false
-                            },
-                            {
-                              "player": {
-                                "name": "NeedCoolerShoes"
-                              }
-                            },
-                            " ",
-                            {
-                              "text": "NeedCoolerShoes",
-                              "font": "ncrs:allure",
-                              "color": "gold"
-                            }
-                          ]
+                          }
                         ],
                         "model": "ncrs:cosmetics/bright_pink_jeans"
                       },

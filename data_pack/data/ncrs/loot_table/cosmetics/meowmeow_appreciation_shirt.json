@@ -52,29 +52,11 @@
                   "text": "https://ncrs.skin/s/40467",
                   "color": "gray",
                   "italic": false
-                },
-                "",
-                [
-                  {
-                    "text": "",
-                    "color": "white",
-                    "italic": false
-                  },
-                  {
-                    "player": {
-                      "name": "NeedCoolerShoes"
-                    }
-                  },
-                  " ",
-                  {
-                    "text": "NeedCoolerShoes",
-                    "font": "ncrs:allure",
-                    "color": "gold"
-                  }
-                ]
+                }
               ],
               "mode": "replace_all"
             },
+            "ncrs:api/cosmetic/lore/common",
             {
               "type": "minecraft:set_components",
               "components": {
@@ -125,26 +107,7 @@
                             "text": "https://ncrs.skin/s/40467",
                             "color": "gray",
                             "italic": false
-                          },
-                          "",
-                          [
-                            {
-                              "text": "",
-                              "color": "white",
-                              "italic": false
-                            },
-                            {
-                              "player": {
-                                "name": "NeedCoolerShoes"
-                              }
-                            },
-                            " ",
-                            {
-                              "text": "NeedCoolerShoes",
-                              "font": "ncrs:allure",
-                              "color": "gold"
-                            }
-                          ]
+                          }
                         ],
                         "model": "ncrs:cosmetics/meowmeow_appreciation_shirt"
                       },
