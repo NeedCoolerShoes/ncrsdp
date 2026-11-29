@@ -1,0 +1,22 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "ncrs:font/api/cosmetic/badges.png",
+      "height": 10,
+      "ascent": 9,
+      "chars": [
+        "\ue000\ue001",
+        "\ue002\u0000",
+        "\ue010\ue011",
+        "\ue012\ue013"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        " ": 2
+      }
+    }
+  ]
+}

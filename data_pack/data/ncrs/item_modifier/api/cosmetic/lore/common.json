@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "ncrs:api/cosmetic/lore/base",
+    {
+      "type": "minecraft:set_lore",
+      "entity": "this",
+      "lore": [
+        {
+          "translate": "item.ncrs.api.cosmetic.lore.rarity.common",
+          "font": "ncrs:api/cosmetics/badges",
+          "color": "white",
+          "italic": false
+        },
+        ""
+      ],
+      "mode": "insert",
+      "offset": 0
+    }
+  ]
+}

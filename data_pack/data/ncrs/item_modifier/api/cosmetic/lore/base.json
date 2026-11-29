@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:set_lore",
+  "lore": [
+    "",
+    {
+      "translate": "item.ncrs.api.cosmetic.lore.instructions",
+      "fallback": "Use in a Cosmetics Table to apply this to an item.",
+      "color": "gray",
+      "italic": false
+    }
+  ],
+  "mode": "append"
+}
