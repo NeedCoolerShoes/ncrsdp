@@ -67,6 +67,7 @@
               ],
               "mode": "replace_all"
             },
+            "ncrs:api/cosmetic/setup",
             "ncrs:api/cosmetic/lore/common",
             {
               "type": "minecraft:set_components",

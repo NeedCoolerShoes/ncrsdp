@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_custom_model_data",
+      "strings": {
+        "values": [
+          "ncrs:api/cosmetic"
+        ],
+        "mode": "replace_all"
+      }
+    }
+  ]
+}
