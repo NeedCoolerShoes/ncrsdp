@@ -1,0 +1,69 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/white"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/light_gray"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/gray"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/black"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/brown"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/red"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/orange"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/yellow"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/lime"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/green"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/cyan"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/light_blue"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/blue"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/purple"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/magenta"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "ncrs:items/blank_mask/pink"
+    }
+  ]
+}

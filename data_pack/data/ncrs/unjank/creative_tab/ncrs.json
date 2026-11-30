@@ -9,6 +9,8 @@
   "items": [
     "ncrs:workbench",
     "ncrs:modifiers",
-    "ncrs:lucky_dips"
+    "ncrs:lucky_dips",
+    "ncrs:blank_masks",
+    "ncrs:cosmetics"
   ]
 }

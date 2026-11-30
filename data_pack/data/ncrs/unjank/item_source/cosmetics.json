@@ -1,0 +1,21 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "#ncrs:api/lucky_dip/pools/common"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "#ncrs:api/lucky_dip/pools/rare"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "#ncrs:api/lucky_dip/pools/epic"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "#ncrs:api/lucky_dip/pools/mythic"
+    }
+  ]
+}
