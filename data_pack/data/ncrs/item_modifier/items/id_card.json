@@ -3,7 +3,7 @@
   "functions": [
     {
       "type": "minecraft:set_item",
-      "item": "minecraft:recovery_compass"
+      "item": "minecraft:writable_book"
     },
     {
       "type": "minecraft:set_custom_data",
@@ -36,6 +36,14 @@
         },
         "'s ID Card"
       ]
+    },
+    {
+      "type": "minecraft:set_writable_book_pages",
+      "pages": [
+        "Property of %1$s %2$s",
+        "HOW TO USE:\nEditing the first page of this book allows you to set the custom lore text.\n\nIt works using translation strings.\n\n%1$s is your face.\n%2$s is your name."
+      ],
+      "mode": "replace_all"
     }
   ]
 }

@@ -4,22 +4,13 @@
   "lore": [
     {
       "text": "",
+      "italic": false,
+      "color": "gray",
       "extra": [
         {
-          "translate": "item.ncrs.modifier.id_card_name",
-          "fallback": "Property of",
-          "font": "minecraft:default",
-          "extra": [
-            " ",
-            {
-              "nbt": "name",
-              "storage": "ncrs:modifiers/id_card",
-              "color": "white",
-              "interpret": true
-            }
-          ],
-          "color": "gray",
-          "italic": false
+          "nbt": "lore",
+          "storage": "ncrs:modifiers/id_card",
+          "interpret": true
         }
       ],
       "font": "ncrs:modifier/id_card"
