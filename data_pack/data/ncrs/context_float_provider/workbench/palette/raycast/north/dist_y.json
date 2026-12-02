@@ -9,7 +9,7 @@
         "path": "position.z"
       },
       "ncrs:workbench/palette/height",
-      "ncrs:workbench/palette/padding_y"
+      "ncrs:workbench/palette/padding_y_top"
     ]
   },
   "right": {
