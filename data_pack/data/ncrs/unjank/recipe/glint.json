@@ -1,0 +1,33 @@
+{
+  "category": "ncrs:cosmetics_bench",
+  "slots": {
+    "cosmetic": {
+      "source": {
+        "type": "unjank:loot",
+        "loot": "ncrs:modifiers/glittering_dust"
+      }
+    },
+    "item": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:barrier",
+          "components": {
+            "minecraft:item_name": "Any Item"
+          }
+        }
+      }
+    },
+    "result": {
+      "source": {
+        "type": "unjank:item",
+        "item": {
+          "id": "minecraft:barrier",
+          "components": {
+            "minecraft:item_name": "Item with toggled enchantment glint"
+          }
+        }
+      }
+    }
+  }
+}

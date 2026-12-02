@@ -22,5 +22,21 @@
         "name": "ncrs:items/lucky_dip/complete_upgrade"
       }
     ]
+  },
+  "item.lucky_dip.complete_big_upgrade": {
+    "subtitle": "item.ncrs.lucky_dip.sound.complete_big_upgrade",
+    "sounds": [
+      {
+        "name": "ncrs:items/lucky_dip/complete_big_upgrade"
+      }
+    ]
+  },
+  "block.workbench.cosmetics_bench.apply_cosmetic": {
+    "subtitle": "block.ncrs.workbench.cosmetics_bench.apply_cosmetic",
+    "sounds": [
+      {
+        "name": "ncrs:workbench/cosmetics_bench/apply_cosmetic"
+      }
+    ]
   }
 }

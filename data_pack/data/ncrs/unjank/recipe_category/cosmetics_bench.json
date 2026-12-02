@@ -1,0 +1,44 @@
+{
+  "menu_type": "minecraft:hopper",
+  "title": {
+    "translate": "block.ncrs.workbench.cosmetics_bench",
+    "fallback": "Cosmetics Table"
+  },
+  "icon": {
+    "type": "unjank:loot",
+    "loot": "ncrs:workbench/cosmetics_bench"
+  },
+  "workstations": {
+    "type": "unjank:loot",
+    "loot": "ncrs:workbench/cosmetics_bench"
+  },
+  "background": {
+    "texture": "ncrs:textures/font/workbench/cosmetics_bench.png",
+    "texture_width": 256,
+    "texture_height": 256,
+    "u": 39,
+    "v": 15,
+    "width": 98,
+    "height": 26
+  },
+  "slots": {
+    "cosmetic": {
+      "role": "input",
+      "x": 5,
+      "y": 5,
+      "slot": 0
+    },
+    "item": {
+      "role": "input",
+      "x": 41,
+      "y": 5,
+      "slot": 2
+    },
+    "result": {
+      "role": "output",
+      "x": 77,
+      "y": 5,
+      "slot": 4
+    }
+  }
+}

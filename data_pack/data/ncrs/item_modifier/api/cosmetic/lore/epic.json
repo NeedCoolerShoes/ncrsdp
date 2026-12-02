@@ -11,8 +11,7 @@
           "font": "ncrs:api/cosmetics/badges",
           "color": "white",
           "italic": false
-        },
-        ""
+        }
       ],
       "mode": "insert",
       "offset": 0
