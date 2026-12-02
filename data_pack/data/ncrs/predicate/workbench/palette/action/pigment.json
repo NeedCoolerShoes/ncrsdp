@@ -12,15 +12,6 @@
         }
       }
     },
-    {
-      "type": "minecraft:int_value_check",
-      "value": {
-        "type": "minecraft:storage",
-        "storage": "ncrs:workbench/palette",
-        "path": "pigment.enabled",
-        "fallback": 0
-      },
-      "test": 1
-    }
+    "ncrs:workbench/palette/action/has_color"
   ]
 }

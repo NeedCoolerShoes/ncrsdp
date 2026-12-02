@@ -3,3 +3,4 @@
 *.kate-swp
 *.zip
 working/
+.venv/
